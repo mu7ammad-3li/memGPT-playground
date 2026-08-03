@@ -1,2 +1,6 @@
 .env
 Course Material
+*.json
+__pycache__/
+*.pyc
+
